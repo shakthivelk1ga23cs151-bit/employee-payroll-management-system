@@ -30,7 +30,7 @@ The system supports two types of employees:
 - Exception Handling
 - Automated Testing
 
-----
+---
 
 ## 2. Technologies Used
 
